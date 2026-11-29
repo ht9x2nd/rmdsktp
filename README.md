@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://phd-istanbul-sql-inherited.trycloudflare.com
+https://grande-peripherals-herself-thumbnails.trycloudflare.com
