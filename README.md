@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://escape-beaver-latter-offices.trycloudflare.com
+https://enabled-reduce-fixtures-currency.trycloudflare.com
