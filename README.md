@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://cooperation-xbox-avatar-foster.trycloudflare.com
+https://tan-springs-entitled-thousand.trycloudflare.com
