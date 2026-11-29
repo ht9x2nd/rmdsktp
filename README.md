@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://hat-honor-album-installation.trycloudflare.com
+https://phd-istanbul-sql-inherited.trycloudflare.com
