@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://command-sleeve-serves-delayed.trycloudflare.com
+https://giants-projectors-republican-will.trycloudflare.com
