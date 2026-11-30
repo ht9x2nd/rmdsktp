@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://jerusalem-economy-usb-missouri.trycloudflare.com
+https://district-tsunami-rides-architects.trycloudflare.com
