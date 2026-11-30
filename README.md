@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://thomas-scanner-knows-craft.trycloudflare.com
+https://jerusalem-economy-usb-missouri.trycloudflare.com
