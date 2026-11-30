@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://courses-estimate-riders-kenneth.trycloudflare.com
+https://cleanup-curious-depot-lou.trycloudflare.com
