@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://giants-projectors-republican-will.trycloudflare.com
+https://magic-ate-project-monsters.trycloudflare.com
