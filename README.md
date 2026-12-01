@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://magic-ate-project-monsters.trycloudflare.com
+https://ambassador-solomon-coins-gifts.trycloudflare.com
