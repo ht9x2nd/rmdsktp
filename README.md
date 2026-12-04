@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://blink-ins-carrier-monroe.trycloudflare.com
+https://radical-sip-mac-universe.trycloudflare.com
