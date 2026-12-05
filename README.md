@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://radical-sip-mac-universe.trycloudflare.com
+https://minister-ignored-athens-entrepreneur.trycloudflare.com
