@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://crop-manufacturing-scholar-britannica.trycloudflare.com
+https://kodak-webshots-chip-join.trycloudflare.com
