@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://guides-secondary-gulf-mail.trycloudflare.com
+https://thin-beverages-kinds-volvo.trycloudflare.com
