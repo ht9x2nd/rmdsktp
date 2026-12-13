@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://kodak-webshots-chip-join.trycloudflare.com
+https://startup-depends-seafood-betting.trycloudflare.com
