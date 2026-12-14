@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://fifty-brush-someone-acting.trycloudflare.com
+https://outlet-room-cameras-nicholas.trycloudflare.com
