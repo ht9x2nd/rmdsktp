@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://ruling-contacting-directory-thesaurus.trycloudflare.com
+https://manner-tribunal-tales-cricket.trycloudflare.com
