@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://rapids-charming-snake-pay.trycloudflare.com
+https://api.trycloudflare.com
