@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://api.trycloudflare.com
+https://comp-attended-quoted-tunnel.trycloudflare.com
