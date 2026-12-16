@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://comp-attended-quoted-tunnel.trycloudflare.com
+https://ultra-luther-ask-cookbook.trycloudflare.com
