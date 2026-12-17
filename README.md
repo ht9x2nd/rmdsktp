@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://denied-known-wings-contributions.trycloudflare.com
+https://volunteers-optics-independence-dramatically.trycloudflare.com
