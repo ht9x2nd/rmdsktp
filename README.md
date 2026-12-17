@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://counties-whale-query-twin.trycloudflare.com
+https://couple-cells-permanent-worth.trycloudflare.com
