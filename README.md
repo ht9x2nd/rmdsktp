@@ -1,4 +1,4 @@
 # rmdsktp
 s
 
-https://each-better-move-knee.trycloudflare.com
+https://charts-cluster-his-locks.trycloudflare.com
